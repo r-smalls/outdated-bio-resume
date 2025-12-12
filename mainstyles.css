@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Julius+Sans+One&display=swap');
+
+/* 
+font-family: "Julius Sans One", sans-serif;
+font-family: "Archivo Narrow", sans-serif;
+*/
+
+
+
+h1 {
+    font-family: "Julius Sans One", sans-serif;
+    font-weight: 700;
+    margin-left: 30px;
+}
+
+p, nav, ul {
+    font-family: "Archivo Narrow", sans-serif;
+    font-size: large;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+h1 span {
+    color: #cc6600;
+}
+
+blockquote {
+    font-family: "Archivo Narrow", sans-serif;
+    font-weight: 500;
+    background: #000000;
+    color: #ffffff;
+    padding: 10px;
+    font-size: medium;
+    margin-left: 10px;
+
+}
+
+header p {
+    background: #000000;
+    color: #ffffff;
+    padding: 10px;
+}
+
+h2 {
+    font-family: "Archivo Narrow", sans-serif;
+    font-size: x-large;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+section {
+    border-top: solid 3px #555252;
+    padding: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+footer {
+    background: #555252;
+    color: #ffffff;
+    padding: 10px;
+}

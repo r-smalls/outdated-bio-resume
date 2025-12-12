@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Julius+Sans+One&display=swap');
+
+/* 
+font-family: "Julius Sans One", sans-serif;
+font-family: "Archivo Narrow", sans-serif;
+*/
+
+body {
+    margin: 0;
+    font-size: 1.25rem;
+    font-family: "Archivo Narrow", sans-serif;
+}
+
+main, footer {
+    padding: 15px;
+}
+
+footer {
+    background: #000;
+    color: #fff;
+    border-bottom: 10px solid #999;
+}
+
+header {
+    background: #589;
+    padding: 10px 0;
+    background-image: url(pics/landscape-banner.jpg!sw800);
+    height: 400px;
+    background-size: cover;
+    background-position: 80%;
+    border-bottom: 10px solid #999;
+}
+
+header h1 {
+    transform: translateY(275px);
+    background: rgba(255, 126, 24, 0.6);
+    padding: 10px;
+    display: inline-block;
+    border-radius: 0 25px 25px 0;
+    font-family: "Julius Sans One", sans-serif;
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+header span {
+    display: block;
+    font-size: 1.70rem;
+    color: beige;
+    text-shadow: 3px 3px rgba(0, 0, 0, 0.5);
+}
